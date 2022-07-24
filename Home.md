@@ -5,5 +5,5 @@
 ![oauth-message](https://user-images.githubusercontent.com/42037023/180645012-d81f43a8-41aa-49d6-9a15-03d920fcc921.png)
 
 ### GitHub OAuth
-
+![oauth-input](https://user-images.githubusercontent.com/42037023/180646504-e095cf92-31ad-487a-a8fb-7a284d85ee9f.png)
 ![oauth-output](https://user-images.githubusercontent.com/42037023/180645779-751b9d02-fd10-41cc-b88f-d2e215c9c573.png)

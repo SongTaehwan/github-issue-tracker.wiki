@@ -1,0 +1,1 @@
+[iOS 패키지 매니저 선택 의사결정 과정](https://github.com/Dihee/issue-tracker-Team08/wiki/%5BiOS%5D-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-%EC%84%A0%ED%83%9D-%EA%B3%BC%EC%A0%95)

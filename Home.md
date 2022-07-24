@@ -1,1 +1,1 @@
-Welcome to the github-issue-tracker wiki!
+프로젝트를 진행하면서 지나온 의사 결정 과정을 기록으로 남기고자 합니다.

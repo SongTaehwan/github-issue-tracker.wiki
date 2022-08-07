@@ -1,4 +1,3 @@
-Welcome to the issue-tracker-Team08 wiki!
 ## 🚀 기술적 목표
 1. MVVM 패턴 적용하기
 2. Coordinator 패턴 적용하기
